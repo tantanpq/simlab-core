@@ -74,13 +74,13 @@ A beta user owes **one valid feedback return**:
 
 ### 4.1 How to return feedback — two routes
 
-**Route A — public repository.** Open an issue or discussion in the project's
-public GitHub repository using the **Beta Feedback** template (the template
-ships with the beta welcome pack and lives in the repo).
+**Route A — public repository.** Open an issue in the project's public GitHub
+repository using the [**Beta Feedback** form](/issues/new?template=feedback-return.yml)
+(the template ships with the beta welcome pack and lives in the repo).
 
 **Route B — structured file.** Complete the feedback file provided in the
-welcome pack (`FEEDBACK.md`, same fields as the template) and return it to us
-directly. This route exists for users whose work cannot be discussed in
+welcome pack ([FEEDBACK.md](FEEDBACK.md), same fields as the form) and return
+it to us directly. This route exists for users whose work cannot be discussed in
 public. No proprietary content is required on either route — bundle *shape*,
 not bundle contents.
 
@@ -328,18 +328,18 @@ were soft.
 ```markdown
 ## What I ran it on
 - Kind of work:
-- Bundle shape (file types, rough count/size):
+- Bundle shape (file types, artifact count and rough total size):
 - Did the bundle include anything beyond final outputs? (trace / state / summaries)
 
 ## Checks I declared
 - Check kinds and counts (JSON equals / JSON includes / JSON array-find / text includes / hash equals):
-- Verdicts received:
+- Verdicts received (quoted, not paraphrased):
 
 ## What failed, confused, or misled
-- (Include anything the seal passed that it shouldn't have, or rejected that it shouldn't have.)
+- (Include anything the seal passed that it shouldn't have, anything it rejected that it shouldn't have, any unclear output, or an explicit "no failure observed" statement.)
 
 ## One check I wished existed
-- (Or: a failure class from my own agent runs that a declared-check set should cover.)
+- (Or: a failure class from my own agent runs that a declared-check set should cover, concrete enough that a candidate check could be drafted.)
 
 ## Optional
 - Attempt manifest hashes, if I ran multiple attempts:

@@ -1,0 +1,41 @@
+name: "Bug report"
+description: "Report a product defect or confusing output. Use Beta Feedback for a valid beta return."
+title: "[Bug] "
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "Describe bundle shape only. Do not include bundle contents or confidential data. A bug report alone does not replace the required Beta Feedback return."
+  -
+    type: "textarea"
+    id: "reproduce"
+    attributes:
+      label: "Steps to reproduce"
+      description: "Include the version and relevant environment, using placeholders for private details."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "expected"
+    attributes:
+      label: "Expected behavior"
+      description: "What should have happened?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "actual"
+    attributes:
+      label: "Actual behavior"
+      description: "What happened instead? Quote any verdict string exactly, without confidential data."
+    validations:
+      required: true
+  -
+    type: "checkboxes"
+    id: "shape-only"
+    attributes:
+      label: "Public report: shape only"
+      options:
+        -
+          label: "I confirm this report contains no bundle contents or confidential data."
+          required: true

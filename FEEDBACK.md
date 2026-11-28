@@ -2,8 +2,10 @@
 
 Beta use is free; the feedback is the price. One valid return is due
 within **14 days** of receiving access, and once more for each supplement
-release we deliver to you. A return is valid when every section below has
-checkable content — a heading alone does not count (see BETA.md §4.2).
+release we deliver to you. A return is valid when the four required sections
+below have checkable content — a heading alone does not count (see
+[BETA.md §4.2](BETA.md#42-what-a-valid-return-contains)). Attempt evidence and
+release-note credit are optional.
 No proprietary content is required: bundle *shape*, not bundle contents.
 
 ## What I ran it on
@@ -22,7 +24,8 @@ No proprietary content is required: bundle *shape*, not bundle contents.
 
 ## One check I wished existed
 - (Or: a failure class from your own agent runs that a declared-check set
-  should be able to cover.)
+  should be able to cover, concrete enough that a candidate check could be
+  drafted.)
 
 ## Optional
 - Attempt manifest hashes, if I ran multiple attempts:

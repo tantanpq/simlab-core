@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  -
+    name: "Private beta feedback (Route B)"
+    url: "https://github.com/tantanpq/simlab-core/blob/main/FEEDBACK.md"
+    about: "Complete FEEDBACK.md and return it directly through your existing beta contact; do not post private material in an issue."

@@ -1,0 +1,142 @@
+name: "Beta Feedback"
+description: "Return beta feedback with the content required by BETA.md section 4.2."
+title: "[Beta Feedback] "
+labels:
+  - "beta-feedback"
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "One valid return is due within 14 days of receiving access, and once more for each supplement delivered to you. See [BETA.md section 4.2](https://github.com/tantanpq/simlab-core/blob/main/BETA.md#42-what-a-valid-return-contains). Required fields need checkable content; a heading alone does not count. Describe bundle shape only. For private returns, complete [FEEDBACK.md](https://github.com/tantanpq/simlab-core/blob/main/FEEDBACK.md) and return it directly through your existing beta contact."
+  -
+    type: "input"
+    id: "work-kind"
+    attributes:
+      label: "1. Kind of work"
+      description: "For example, a code change, document set, or data pipeline output."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "file-types"
+    attributes:
+      label: "1. Bundle file types"
+      description: "List file types only, without bundle contents."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "artifact-count"
+    attributes:
+      label: "1. Artifact count"
+      description: "Give the number of artifacts in the bundle."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "total-size"
+    attributes:
+      label: "1. Rough total size"
+      description: "Give an approximate total size, including units."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "beyond-outputs"
+    attributes:
+      label: "1. Anything beyond final outputs?"
+      description: "Say whether the bundle included anything beyond final outputs, such as traces, state, or summaries; explicitly say if it did not. Describe shape only."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "json-equals"
+    attributes:
+      label: "2. JSON equals count"
+      description: "Enter the count of checks of this kind. Enter 0 if none."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "json-includes"
+    attributes:
+      label: "2. JSON includes count"
+      description: "Enter the count of checks of this kind. Enter 0 if none."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "json-array-find"
+    attributes:
+      label: "2. JSON array-find count"
+      description: "Enter the count of checks of this kind. Enter 0 if none."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "text-includes"
+    attributes:
+      label: "2. text includes count"
+      description: "Enter the count of checks of this kind. Enter 0 if none."
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "hash-equals"
+    attributes:
+      label: "2. hash equals count"
+      description: "Enter the count of checks of this kind. Enter 0 if none."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "verdicts"
+    attributes:
+      label: "2. Verdict string(s) received"
+      description: "Give the exact verdict string(s), quoted, not paraphrased; for example, \"PASS_CANDIDATE_ONLY\"."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "failures"
+    attributes:
+      label: "3. What failed, confused, or misled"
+      description: "Describe anything the seal passed that it should not have, anything it rejected that it should not have, or any unclear output. Otherwise write an explicit \"no failure observed\" statement. Describe the case without bundle contents or confidential data."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "wished-check"
+    attributes:
+      label: "4. One check you wished existed"
+      description: "Or name a failure class from your own agent runs that a declared-check set should cover. Be concrete enough that a candidate check could be drafted."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "attempt-hashes"
+    attributes:
+      label: "5. Attempt evidence (optional)"
+      description: "If you ran multiple attempts, manifest hashes alone are enough; no files needed."
+    validations:
+      required: false
+  -
+    type: "dropdown"
+    id: "credit"
+    attributes:
+      label: "Release-note credit (optional)"
+      description: "May we credit you by name in release notes?"
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: false
+  -
+    type: "checkboxes"
+    id: "shape-only"
+    attributes:
+      label: "Public return: shape only"
+      options:
+        -
+          label: "I confirm this return contains no bundle contents or confidential data."
+          required: true
