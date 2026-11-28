@@ -19,9 +19,9 @@ the agent — or you.
 
 ## Returning feedback
 
-- **Route A — here.** Open an issue with the **Beta Feedback** template.
+- **Route A — here.** Open the [**Beta Feedback** form](/issues/new?template=feedback-return.yml).
   What a valid return must contain is spelled out in the template and in
-  BETA.md §4.2.
+  [BETA.md §4.2](BETA.md#42-what-a-valid-return-contains).
 - **Route B — privately.** Complete [FEEDBACK.md](FEEDBACK.md) and return
   it to us directly. This route exists for work that cannot be discussed
   in public. No proprietary content is required on either route — bundle

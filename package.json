@@ -1,0 +1,7 @@
+{
+  "name": "simlab-core-docs",
+  "private": true,
+  "scripts": {
+    "test": "node --test scripts/check-docs.mjs"
+  }
+}
